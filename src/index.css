@@ -1,0 +1,122 @@
+* {
+  box-sizing: border-box;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+body {
+  background-color: #fce4ec;
+  color: #333;
+  margin: 0;
+  padding: 0;
+}
+
+
+.app-container, .login-container, .register-container, .confesion-container, .muro-container {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 20px;
+}
+
+form {
+  background: white;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.1);
+  max-width: 500px;
+  margin: 20px auto;
+}
+
+input, select, textarea {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border: 1px solid #ddd;
+  border-radius: 5px;
+  font-size: 16px;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background-color: #e91e63; 
+  color: white;
+  padding: 10px 20px;
+  border: none;
+  border-radius: 5px;
+  cursor: pointer;
+  font-size: 16px;
+  transition: background 0.3s;
+  margin: 5px;
+}
+
+button:hover {
+  background-color: #c2185b;
+}
+
+.btn-cancelar {
+  background-color: #757575;
+}
+.btn-cancelar:hover {
+  background-color: #424242;
+}
+
+nav {
+  background-color: white;
+  padding: 15px;
+  border-radius: 8px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.05);
+  margin-bottom: 20px;
+  flex-wrap: wrap;
+}
+
+nav p {
+  font-weight: bold;
+  color: #e91e63;
+  margin: 0 10px;
+}
+
+
+.card-confesion {
+  background: white;
+  border: none !important; 
+  border-left: 5px solid #e91e63 !important;
+  border-radius: 8px;
+  padding: 20px !important;
+  margin-bottom: 20px !important;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  transition: transform 0.2s;
+}
+
+.card-confesion:hover {
+  transform: translateY(-3px); 
+}
+
+.card-confesion h3 {
+  color: #c2185b;
+  margin-top: 0;
+}
+
+.info-footer {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 15px;
+  font-size: 0.9em;
+  color: #666;
+}
+
+.checkboxes label {
+  display: block;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+input[type="checkbox"] {
+  width: auto;
+  margin-right: 10px;
+}
